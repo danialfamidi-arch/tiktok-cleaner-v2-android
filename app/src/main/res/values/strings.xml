@@ -1,0 +1,5 @@
+<resources>
+<string name="app_name">TikTok Cleaner V2</string>
+<string name="accessibility_service_label">TikTok Cleaner V2 Accessibility</string>
+<string name="accessibility_description">Mendeteksi tombol tindakan TikTok setelah pengguna menyiapkan satu tindakan. Tidak membaca password.</string>
+</resources>
